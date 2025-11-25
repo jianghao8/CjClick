@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "uWm/2z1wezc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\16909\\Desktop\\projects\\CjClick\\CjClick.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\16909\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\16909\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net462\\1.0.3\\microsoft.netframework.referenceassemblies.net462.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

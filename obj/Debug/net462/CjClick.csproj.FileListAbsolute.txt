@@ -1,0 +1,8 @@
+C:\Users\16909\Desktop\projects\CjClick\bin\net462\CjClick.exe
+C:\Users\16909\Desktop\projects\CjClick\obj\Debug\net462\CjClick.csproj.AssemblyReference.cache
+C:\Users\16909\Desktop\projects\CjClick\obj\Debug\net462\CjClick.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\16909\Desktop\projects\CjClick\obj\Debug\net462\CjClick.csproj.CoreCompileInputs.cache
+C:\Users\16909\Desktop\projects\CjClick\obj\Debug\net462\CjClick.exe
+C:\Users\16909\Desktop\projects\CjClick\bin\Debug\net462\CjClick.exe
+C:\Users\16909\Desktop\projects\CjClick\bin\Debug\net462\CjClick.pdb
+C:\Users\16909\Desktop\projects\CjClick\obj\Debug\net462\CjClick.pdb
